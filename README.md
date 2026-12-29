@@ -2,7 +2,7 @@
 
 A dashboard that predicts a small cafe's daily sales for the next 30 days, so the owner can plan stock and staff. The sales data is synthetic.
 
-- Live dashboard: `add your Render link`
+- Live dashboard: https://cafe-sales-forecast.plotly.app/
 
 ![Dashboard](docs/dashboard.png)
 
@@ -55,10 +55,14 @@ Prophet with a weekly pattern, a trend and one shared holiday effect. `model.py`
 
 Limits: one year of data is too short to learn a yearly pattern. The 80% range held only 67% of the test days, so treat it as a little too narrow.
 
-## Deploy on Render
+## Deployment
 
-1. Push this folder to a public GitHub repository.
-2. In Render choose New, then Blueprint, and select the repository. `render.yaml` holds the settings.
-3. Open the URL Render gives you. The free plan sleeps when idle, so the first visit can be slow.
+The live dashboard runs on Plotly Cloud's free plan:
+
+1. Sign in at https://cloud.plotly.com and select Publish.
+2. Drag in all the files and folders from this project.
+3. Set the main file to `app.py` and Python to 3.13, then select Save & publish.
+
+`render.yaml` is included for hosting on Render instead, which may ask for a payment card.
 
 The server installs only `requirements.txt`. Prophet is not needed there because the forecast is already saved.
