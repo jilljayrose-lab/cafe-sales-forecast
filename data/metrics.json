@@ -1,0 +1,118 @@
+{
+  "cleaning": {
+    "raw_rows": 366,
+    "duplicates": 4,
+    "blank_sales": 5,
+    "typing_errors": 2,
+    "missing_days": 3,
+    "clean_rows": 365
+  },
+  "tuning": [
+    {
+      "cps": 0.2,
+      "mode": "multiplicative",
+      "use_holiday": true,
+      "val_mae": 109.67
+    },
+    {
+      "cps": 0.5,
+      "mode": "multiplicative",
+      "use_holiday": true,
+      "val_mae": 110.03
+    },
+    {
+      "cps": 0.5,
+      "mode": "additive",
+      "use_holiday": true,
+      "val_mae": 110.46
+    },
+    {
+      "cps": 0.2,
+      "mode": "additive",
+      "use_holiday": true,
+      "val_mae": 111.03
+    },
+    {
+      "cps": 0.05,
+      "mode": "multiplicative",
+      "use_holiday": true,
+      "val_mae": 114.64
+    },
+    {
+      "cps": 0.05,
+      "mode": "additive",
+      "use_holiday": true,
+      "val_mae": 115.19
+    },
+    {
+      "cps": 0.5,
+      "mode": "multiplicative",
+      "use_holiday": false,
+      "val_mae": 119.38
+    },
+    {
+      "cps": 0.5,
+      "mode": "additive",
+      "use_holiday": false,
+      "val_mae": 119.77
+    },
+    {
+      "cps": 0.2,
+      "mode": "multiplicative",
+      "use_holiday": false,
+      "val_mae": 120.26
+    },
+    {
+      "cps": 0.2,
+      "mode": "additive",
+      "use_holiday": false,
+      "val_mae": 121.24
+    },
+    {
+      "cps": 0.05,
+      "mode": "multiplicative",
+      "use_holiday": false,
+      "val_mae": 126.25
+    },
+    {
+      "cps": 0.05,
+      "mode": "additive",
+      "use_holiday": false,
+      "val_mae": 126.67
+    },
+    {
+      "cps": 0.01,
+      "mode": "multiplicative",
+      "use_holiday": true,
+      "val_mae": 135.14
+    },
+    {
+      "cps": 0.01,
+      "mode": "additive",
+      "use_holiday": true,
+      "val_mae": 136.29
+    },
+    {
+      "cps": 0.01,
+      "mode": "additive",
+      "use_holiday": false,
+      "val_mae": 147.28
+    },
+    {
+      "cps": 0.01,
+      "mode": "multiplicative",
+      "use_holiday": false,
+      "val_mae": 147.44
+    }
+  ],
+  "best": {
+    "cps": 0.2,
+    "mode": "multiplicative",
+    "use_holiday": true
+  },
+  "test_mae": 125.4,
+  "test_mae_default": 143.89,
+  "baseline_mae": 147.36,
+  "test_mean_sales": 1185.62,
+  "interval_coverage": 0.667
+}

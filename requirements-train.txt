@@ -1,0 +1,4 @@
+-r requirements.txt
+prophet==1.6.0
+holidays==0.111
+pytest==9.2.0
